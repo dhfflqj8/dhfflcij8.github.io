@@ -1,0 +1,147 @@
+﻿<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="상우의 개인 웹사이트 - 소개, 관심사, 프로젝트를 담은 포트폴리오입니다." />
+    <meta property="og:title" content="Sangwoo | Personal Website" />
+    <meta property="og:description" content="배우고 만들고 기록하는 개인 웹사이트입니다." />
+    <meta property="og:type" content="website" />
+    <title>Sangwoo | Personal Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="홈으로 이동">SW</a>
+      <nav aria-label="주요 메뉴">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Personal Website</p>
+          <h1>안녕하세요,<br />저는 <span>상우</span>입니다.</h1>
+          <p class="hero-text">
+            호기심으로 배우고, 손으로 만들고, 작은 기록들을 쌓아가는 사람입니다.
+            이곳은 저를 소개하고 프로젝트와 생각을 모아두는 개인 웹사이트입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">작업 보기</a>
+            <a class="button secondary" href="#contact">연락하기</a>
+          </div>
+        </div>
+        <aside class="profile-card reveal" style="--delay: 120ms" aria-label="프로필 요약">
+          <div class="portrait">상우</div>
+          <p class="card-label">Currently into</p>
+          <ul>
+            <li>웹 개발과 디자인</li>
+            <li>배운 것을 정리하는 글쓰기</li>
+            <li>작지만 완성도 있는 프로젝트</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="about" class="section section-grid">
+        <div class="section-title reveal">
+          <p class="eyebrow">About</p>
+          <h2>나는 이런 사람</h2>
+        </div>
+        <div class="about-panel reveal" style="--delay: 100ms">
+          <p>
+            새로운 기술을 배울 때 단순히 따라 하는 것보다, 왜 그렇게 동작하는지 이해하는 과정을 좋아합니다.
+            아직 다듬어가는 중인 공간이지만, 앞으로 공부한 내용과 만든 것들을 차곡차곡 업데이트할 예정입니다.
+          </p>
+          <div class="stats">
+            <article>
+              <strong>01</strong>
+              <span>Learn</span>
+              <p>배운 내용을 나만의 언어로 정리합니다.</p>
+            </article>
+            <article>
+              <strong>02</strong>
+              <span>Build</span>
+              <p>아이디어를 작게라도 실제로 구현해봅니다.</p>
+            </article>
+            <article>
+              <strong>03</strong>
+              <span>Share</span>
+              <p>결과와 시행착오를 기록으로 남깁니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>앞으로 채워갈 프로젝트</h2>
+        </div>
+        <div class="project-list">
+          <article class="project-card reveal">
+            <span>Web</span>
+            <h3>나만의 포트폴리오</h3>
+            <p>GitHub Pages로 배포하는 개인 소개 사이트입니다. 지금 보고 있는 이 페이지가 첫 번째 버전입니다.</p>
+            <a href="https://github.com/dhfflqj8/dhfflcij8.github.io" target="_blank" rel="noreferrer">GitHub 보기</a>
+          </article>
+          <article class="project-card reveal" style="--delay: 100ms">
+            <span>Study</span>
+            <h3>학습 기록 아카이브</h3>
+            <p>공부한 개념, 실습 코드, 막혔던 지점을 정리하는 공간으로 확장할 수 있습니다.</p>
+            <a href="#notes">노트로 이동</a>
+          </article>
+          <article class="project-card reveal" style="--delay: 200ms">
+            <span>Next</span>
+            <h3>다음 프로젝트</h3>
+            <p>웹앱, 데이터 분석, 디자인 실험 등 관심 있는 작업을 여기에 추가해보세요.</p>
+            <a href="#contact">아이디어 남기기</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes" class="section section-grid notes-section">
+        <div class="section-title reveal">
+          <p class="eyebrow">Notes</p>
+          <h2>짧은 기록</h2>
+        </div>
+        <div class="notes reveal" style="--delay: 100ms">
+          <article>
+            <time datetime="2026-04-30">2026.04.30</time>
+            <h3>첫 웹사이트를 열었습니다.</h3>
+            <p>작은 시작이지만, 앞으로 프로젝트와 공부 기록을 하나씩 채워갈 예정입니다.</p>
+          </article>
+          <article>
+            <time datetime="2026-05-01">Next</time>
+            <h3>다음에 넣으면 좋은 것들</h3>
+            <p>프로필 사진, 자기소개 문장, 이메일, 실제 프로젝트 링크를 추가하면 훨씬 살아납니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>같이 이야기해요.</h2>
+        <p>아래 링크는 원하는 연락처로 바꿔서 사용할 수 있습니다.</p>
+        <div class="contact-links">
+          <a href="mailto:your-email@example.com">Email</a>
+          <a href="https://github.com/dhfflqj8" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://github.com/dhfflqj8/dhfflcij8.github.io" target="_blank" rel="noreferrer">Repository</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Sangwoo. Built with GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
