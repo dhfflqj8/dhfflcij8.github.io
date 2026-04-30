@@ -1,4 +1,19 @@
-document.querySelector("#year").textContent = new Date().getFullYear();
+﻿document.querySelector("#year").textContent = new Date().getFullYear();
+
+const menuButton = document.querySelector(".menu-toggle");
+const nav = document.querySelector("#site-nav");
+
+menuButton.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("is-open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+});
+
+nav.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("is-open");
+    menuButton.setAttribute("aria-expanded", "false");
+  });
+});
 
 const observer = new IntersectionObserver(
   (entries) => {
@@ -9,7 +24,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.18 }
+  { threshold: 0.12 }
 );
 
 document.querySelectorAll(".reveal").forEach((element) => {
